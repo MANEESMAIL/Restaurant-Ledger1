@@ -15,3 +15,6 @@ In-page edit/delete/void forms replace native JavaScript dialogs. WebChromeClien
 
 ## v0.4
 Itemised kitchen bills and expandable sales, expense, purchase and repayment details. Existing storage key retained.
+
+## v0.6
+Native Android PDF/CSV export via document picker and share sheet. Export dates filter exported records only; supplier balances are all dates. Order creation, edit and payment timestamps use device clock; old records without timestamps display Not recorded. Android runtime and build not verified.
