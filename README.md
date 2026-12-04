@@ -12,3 +12,6 @@ Menu and recipes, stock purchases and wastage, order creation and table conflict
 
 ## v0.3
 In-page edit/delete/void forms replace native JavaScript dialogs. WebChromeClient enabled. Existing storage key and application ID retained. Android build and device testing required.
+
+## v0.4
+Itemised kitchen bills and expandable sales, expense, purchase and repayment details. Existing storage key retained.
