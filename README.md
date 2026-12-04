@@ -9,3 +9,6 @@ Install JDK 17, Android SDK 35 and Gradle 8.9; run gradle assembleDebug. Output 
 
 ## Scope
 Menu and recipes, stock purchases and wastage, order creation and table conflict check, kitchen preparation and bill closure, expense recording, supplier credit repayment, staff directory, aggregate financial reports, copyable JSON backup. Add ingredients before creating recipes. Credit sales are recorded but customer repayment is not implemented. Staff roles are descriptive, not access controls. No formal accounting profit, tax, discounts, receipt printing, backup restore, audit log, encryption, multi-device sync or production signing. Local storage can be lost when app data is cleared. Do not use for live accounts until tested and extended. No APK has been compiled or device-tested here.
+
+## v0.3
+In-page edit/delete/void forms replace native JavaScript dialogs. WebChromeClient enabled. Existing storage key and application ID retained. Android build and device testing required.
