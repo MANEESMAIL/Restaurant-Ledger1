@@ -18,3 +18,6 @@ Itemised kitchen bills and expandable sales, expense, purchase and repayment det
 
 ## v0.6
 Native Android PDF/CSV export via document picker and share sheet. Export dates filter exported records only; supplier balances are all dates. Order creation, edit and payment timestamps use device clock; old records without timestamps display Not recorded. Android runtime and build not verified.
+
+## v0.7
+Daily Review: date-specific bills, payment totals, pending and voided orders, food sales, PDF/CSV export. Completed bills use payment date. Voids restate original bill date.
